@@ -1,0 +1,17 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+data/
+*.log
+.venv/
+local/
+# wrangler local cache
+.wrangler/
+
+dist/
+build/
+*.egg-info/

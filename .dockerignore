@@ -1,0 +1,16 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+﻿# Allowlist only build inputs so local .env*, data/, .codex/, logs, and caches stay outside Docker build context.
+*
+!/pyproject.toml
+!/MANIFEST.in
+!/README.md
+!/SKILL.md
+!/.env.example
+!/LICENSE
+!/yyexe
+!/strategies
+!/patterns
+!/agents
+**/__pycache__
+**/*.pyc
+**/*.pyo
